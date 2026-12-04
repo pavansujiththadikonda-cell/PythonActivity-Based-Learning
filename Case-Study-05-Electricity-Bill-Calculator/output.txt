@@ -1,0 +1,10 @@
+===== Electricity Bill Calculator =====
+Enter customer name: rahul
+Enter electricity units consumed: 250
+
+===== Electricity Bill =====
+Customer Name: rahul
+Units Consumed: 250.0
+Total Bill: Rs. 750.0
+==============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
