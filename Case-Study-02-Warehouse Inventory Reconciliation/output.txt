@@ -1,0 +1,13 @@
+===== Warehouse Inventory Reconciliation =====
+Enter product name: laptop
+Enter expected stock quantity: 100
+Enter actual stock quantity: 120
+
+===== Inventory Report =====
+Product Name: laptop
+Expected Stock: 100
+Actual Stock: 120
+Status: Surplus Stock
+Extra Items: 20
+===========================================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
