@@ -1,0 +1,35 @@
+===== ATM Transaction Simulator =====
+
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+Enter your choice: 1
+Current Balance: Rs. 10000.0
+
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+Enter your choice: 2
+Enter deposit amount: 2000
+Deposit successful!
+Updated Balance: Rs. 12000.0
+
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+Enter your choice: 3
+Enter withdrawal amount: 3000
+Withdrawal successful!
+Updated Balance: Rs. 9000.0
+
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+Enter your choice: 4
+Thank you for using the ATM!
+==============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
