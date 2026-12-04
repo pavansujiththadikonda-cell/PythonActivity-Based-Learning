@@ -1,0 +1,15 @@
+===== Employee Salary Calculator =====
+Enter employee name: rahul
+Enter basic salary: 40000
+
+===== Salary Report =====
+Employee Name: rahul
+Basic Salary: 40000.0
+HRA: 8000.0
+DA: 4000.0
+Bonus: 2000.0
+Gross Salary: 54000.0
+Tax: 5400.0
+Net Salary: 48600.0
+==============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
