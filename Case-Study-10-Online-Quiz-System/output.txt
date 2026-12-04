@@ -1,0 +1,50 @@
+===== Online Quiz System =====
+
+Question 1 : What is the capital of India?
+1. Mumbai
+2. New Delhi
+3. Chennai
+4. Hyderabad
+Enter your answer (1-4): 2
+Correct!
+
+Question 2 : Which language is used for Python programming?
+1. Python
+2. HTML
+3. CSS
+4. SQL
+Enter your answer (1-4): 1
+Correct!
+
+Question 3 : What is 5 + 7?
+1. 10
+2. 11
+3. 12
+4. 13
+Enter your answer (1-4): 3
+Correct!
+
+Question 4 : Which planet is known as the Red Planet?
+1. Earth
+2. Venus
+3. Jupiter
+4. Mars
+Enter your answer (1-4): 4
+Correct!
+
+Question 5 : What does CPU stand for?
+1. Central Processing Unit
+2. Computer Personal Unit
+3. Central Program Utility
+4. Control Processing User
+Enter your answer (1-4): 2
+Incorrect!
+
+===== Quiz Result =====
+Total Questions: 5
+Correct Answers: 4
+Wrong Answers: 1
+Final Score: 4 / 5
+Grade: Good!
+==============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
