@@ -1,0 +1,16 @@
+===== Student Grade Analyzer =====
+Enter student name: C:\Users\pavan\AppData\Local\Programs\Python\Python313\python.exe "c:/Users/pavan/OneDrive/Desktop/PythonActivity-Based-Learning/Case-Study-03-Student Grade Analyzer/main.py"
+Enter mark for Subject 1: 95
+Enter mark for Subject 2: 88
+Enter mark for Subject 3: 92
+Enter mark for Subject 4: 85
+Enter mark for Subject 5: 90
+
+===== Student Report =====
+Student Name: C:\Users\pavan\AppData\Local\Programs\Python\Python313\python.exe "c:/Users/pavan/OneDrive/Desktop/PythonActivity-Based-Learning/Case-Study-03-Student Grade Analyzer/main.py"
+Total Marks: 450.0
+Average Marks: 90.0
+Grade: A
+Result: Pass
+===============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
