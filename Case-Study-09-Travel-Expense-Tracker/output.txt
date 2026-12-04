@@ -1,0 +1,45 @@
+===== Travel Expense Tracker =====
+
+1. Add Expense
+2. View Expenses
+3. Calculate Total
+4. Exit
+Enter your choice: 1
+Enter expense category: food
+Enter expense amount: 500
+Expense added successfully!
+
+1. Add Expense
+2. View Expenses
+3. Calculate Total
+4. Exit
+Enter your choice: 1
+Enter expense category: transport
+Enter expense amount: 300
+Expense added successfully!
+
+1. Add Expense
+2. View Expenses
+3. Calculate Total
+4. Exit
+Enter your choice: 2
+
+===== Expense List =====
+food - 500.0
+transport - 300.0
+
+1. Add Expense
+2. View Expenses
+3. Calculate Total
+4. Exit
+Enter your choice: 3
+Total Expenses: Rs. 800.0
+
+1. Add Expense
+2. View Expenses
+3. Calculate Total
+4. Exit
+Enter your choice: 4
+Thank you for using the Expense Tracker!
+==============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
