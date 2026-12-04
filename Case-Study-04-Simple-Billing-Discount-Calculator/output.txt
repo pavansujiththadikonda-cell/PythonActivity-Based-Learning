@@ -1,0 +1,16 @@
+===== Simple Billing & Discount Calculator =====
+Enter customer name: rahul
+Enter item name: laptop
+Enter quantity: 3
+Enter price per item: 2000
+
+===== Billing Summary =====
+Customer Name: rahul
+Item Name: laptop
+Quantity: 3
+Price per Item: 2000.0
+Total Amount: 6000.0
+Discount: 1200.0
+Final Amount: 4800.0
+==============================
+PS C:\Users\pavan\OneDrive\Desktop\PythonActivity-Based-Learning> 
